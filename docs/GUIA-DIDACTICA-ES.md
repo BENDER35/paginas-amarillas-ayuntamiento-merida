@@ -223,6 +223,10 @@ bidireccional**: lo que empujes (`git push`) en uno aparece en el otro.
 - GitLab → GitHub: el job `mirror-github` de `.gitlab-ci.yml`.
 - Respaldo en tu máquina: `scripts/mirror-sync.sh` (con cron cada 10 minutos
   sincroniza sin que tengas que acordarte). `--status` solo comprueba el estado.
+  En la máquina del autor está instalado en el crontab cada 10 min.
+- ⚠️ Si el pipeline de GitLab se queda en `ci_quota_exceeded`, es que el espacio de
+  nombres agotó los minutos gratuitos de GitLab.com ese mes: el YAML y el token están
+  bien (verificado), y el cron local mantiene el espejo igualmente.
 
 La **release** (ZIP con el JAR de Java y el `.exe` de Windows ya compilados) se
 publica en las páginas de «Releases» de ambos repositorios. Para generarla tú:

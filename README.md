@@ -141,8 +141,13 @@ docs/                            Guías didácticas ES / EN / EU / AST
   up-to-date»), así que los dos espejos **no entran en bucle**.
 - **Respaldo local:** `scripts/mirror-sync.sh` (por cron, p. ej. cada 10 min) sincroniza
   `main` y las tags en ambos sentidos; `--status` solo informa del estado.
-- Verificado: un push en GitHub aparece en GitLab y un push en GitLab aparece en GitHub
-  (verificado el 10/12/2026, ver la guía didáctica).
+  En esta máquina está instalado en el crontab (cada 10 minutos).
+- Verificado: un push en GitHub aparece en GitLab (workflow, OK) y un push en GitLab
+  aparece en GitHub (vía `mirror-sync.sh`, OK) — 10/12/2026.
+- ⚠️ Nota: el job de CI de GitLab puede quedar en `ci_quota_exceeded` si el espacio de
+  nombres agota sus minutos gratuitos de GitLab.com (ocurrió el 10/12/2026). El YAML es
+  válido y la variable `GH_PUSH_TOKEN` está configurada; mientras tanto, el cron local
+  garantiza el espejo en ambos sentidos.
 
 ## Licencia / License
 
