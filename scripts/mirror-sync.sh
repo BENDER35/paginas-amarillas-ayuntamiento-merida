@@ -23,8 +23,11 @@ git remote get-url gitlab  >/dev/null 2>&1 || git remote add gitlab  "$GITLAB_UR
 
 git fetch --quiet github "$RAMA"
 git fetch --quiet gitlab "$RAMA"
-git fetch --quiet github --tags
-git fetch --quiet gitlab --tags
+# --force en tags: GitHub guarda la tag anotada y GitLab la misma tag sin el
+# objeto anotado (apunta al mismo commit); sin --force el fetch de tags se
+# rechaza ("sobrescribiría tag existente") y el script se detendría con set -e.
+git fetch --quiet --force github --tags
+git fetch --quiet --force gitlab --tags
 
 GH=$(git rev-parse "github/$RAMA" 2>/dev/null || echo "-")
 GL=$(git rev-parse "gitlab/$RAMA" 2>/dev/null || echo "-")
@@ -53,6 +56,6 @@ done
 echo "Empujando a GitHub y a GitLab..."
 git push --quiet github "HEAD:$RAMA"
 git push --quiet gitlab "HEAD:$RAMA"
-git push --quiet github --tags || echo "Aviso: alguna tag no se pudo empujar a GitHub (¿ya existe con otro contenido?)."
-git push --quiet gitlab --tags || echo "Aviso: alguna tag no se pudo empujar a GitLab (¿ya existe con otro contenido?)."
+git push --quiet --force github --tags || echo "Aviso: alguna tag no se pudo empujar a GitHub (¿ya existe con otro contenido?)."
+git push --quiet --force gitlab --tags || echo "Aviso: alguna tag no se pudo empujar a GitLab (¿ya existe con otro contenido?)."
 echo "OK: GitHub y GitLab sincronizados en $RAMA ($(git rev-parse --short HEAD))."
