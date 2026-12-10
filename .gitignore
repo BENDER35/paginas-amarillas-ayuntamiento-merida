@@ -1,0 +1,9 @@
+# Artefactos de compilación (la release ZIP se genera con scripts/crear-release-zip.sh)
+java/build/
+java/paginas-amarillas.jar
+windows-dotnet/*/bin/
+windows-dotnet/*/obj/
+windows-dotnet/publish/
+dist/
+*.zip
+__pycache__/

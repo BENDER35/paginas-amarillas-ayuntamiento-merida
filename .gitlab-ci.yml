@@ -1,0 +1,34 @@
+# CI de GitLab:
+#  - probar: compila Java y .NET y ejecuta la batería de pruebas (scripts/probar-todo.sh)
+#  - espejo-github: espejo automático GitLab -> GitHub (dirección contraria al
+#    workflow .github/workflows/espejo-gitlab.yml). Entre ambos forman el
+#    espejo bidireccional. Empujar un commit ya presente es "up-to-date"
+#    (sin evento nuevo), así que no hay bucle infinito.
+probar:
+  stage: test
+  image: eclipse-temurin:21-jdk
+  variables:
+    GIT_DEPTH: "0"
+  script:
+    - apt-get update && apt-get install -y python3 || true
+    - ./scripts/probar-todo.sh
+
+mirror-github:
+  stage: espejo
+  rules:
+    - if: '$CI_COMMIT_TAG'
+    - if: '$CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "push"'
+  variables:
+    GIT_DEPTH: "0"
+  script:
+    - |
+      if [ -z "$GH_PUSH_TOKEN" ]; then
+        echo "ERROR: falta la variable GH_PUSH_TOKEN en GitLab (token de GitHub con permiso repo)."
+        exit 1
+      fi
+      git remote add github "https://x-access-token:${GH_PUSH_TOKEN}@github.com/BENDER35/paginas-amarillas-ayuntamiento-merida.git"
+      if [ -n "$CI_COMMIT_TAG" ]; then
+        git push github "refs/tags/$CI_COMMIT_TAG"
+      else
+        git push github HEAD:main
+      fi

@@ -1,0 +1,101 @@
+id;tipo;nombre;cargo;telefono;email;direccion;web;categoria;notas
+1;servicio;Ayuntamiento de Mérida;Atención general;924380100;;Plaza de España, 1. Mérida;https://merida.es;General;Teléfono general del Ayuntamiento
+2;servicio;Registro General;Registro de entrada y salida;924380150;registro@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración;Edificio principal
+3;servicio;Gestión Tributaria;Tributos y rentas;924380119;rentas@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración y Hacienda;Edificio principal
+4;servicio;Intervención;Intervención municipal;924380118;intervencion@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración y Hacienda;Edificio principal
+5;servicio;Contrataciones y Patrimonio;Contratación y patrimonio;924380106;contratacion@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración y Hacienda;Edificio principal
+6;servicio;Gabinete Jurídico;Asesoría jurídica;924380131;gabinetejuridico@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración;Edificio principal
+7;servicio;Negociado de Cementerio;Cementerio municipal;924380151;negcementerio@merida.es;Plaza de España, 1. Mérida;https://merida.es;Servicios municipales;Edificio principal
+8;servicio;Turismo;Oficina de turismo municipal;924380162;turismo@merida.es;Plaza de España, 1. Mérida;https://merida.es;Turismo;Edificio principal
+9;servicio;Gabinete de Comunicación;Comunicación municipal;924380184;comunicacion@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración;Edificio principal
+10;servicio;Estadística (Padrón de habitantes);Padrón municipal;924380128;estadistica@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración;Edificio principal
+11;servicio;Tesorería;Tesorería municipal;924380122;tesoreria@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración y Hacienda;Edificio principal
+12;servicio;Recursos Humanos;Personal municipal;924380111;personal@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración;Edificio principal
+13;servicio;Secretaría General;Secretaría municipal;924380126;secretaria@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración;Edificio principal
+14;servicio;Catastro;Catastro;924380147;catastro@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración y Hacienda;Edificio principal
+15;servicio;Nuevas Tecnologías;Transformación digital;924380123;desarrollotecnologico@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración;Edificio principal
+16;servicio;Festejos;Festejos municipales;924380101;festejos@merida.es;Plaza de España, 1. Mérida;https://merida.es;Cultura y Festejos;Edificio principal
+17;servicio;Gabinete de Alcaldía;Alcaldía;924380115;alcaldia@merida.es;Plaza de España, 1. Mérida;https://merida.es;Administración;Edificio principal
+18;servicio;Urbanismo;Urbanismo y ciudad;924304356;urbanismo@merida.es;Calle Concordia, 9. Mérida;https://merida.es;Urbanismo;Otros edificios
+19;servicio;Sanidad;Sanidad municipal;924330654;sanidad@merida.es;Calle Concordia, 9. Mérida;https://merida.es;Servicios Sociales y Sanidad;Otros edificios
+20;servicio;Cultura;Cultura municipal;924330600;cultura@merida.es;Centro Cultural Alcazaba. Calle John Lennon, 5. Mérida;https://merida.es;Cultura y Festejos;Otros edificios
+21;servicio;Comercio y Emprendimiento;Comercio y emprendimiento;924380116;comercio@merida.es;Centro Cultural Alcazaba. Calle John Lennon, 5. Mérida;https://merida.es;Comercio;Otros edificios
+22;servicio;Participación Ciudadana;Participación ciudadana;924380100;participacionciudadana@merida.es;Centro Cultural Alcazaba. Calle John Lennon, 5. Mérida;https://merida.es;Administración;Otros edificios
+23;servicio;Deportes;Deportes e infraestructuras deportivas;924373365;deportes@merida.es;Fondo Sur Estadio Romano. Calle Villafranca de los Barros. Mérida;https://merida.es;Deportes;Otros edificios
+24;servicio;Igualdad;Igualdad;924389023;igualdad@merida.es;Centro Clara Campoamor. Calle Ortega Muñoz, s/n. Mérida;https://merida.es;Igualdad;Otros edificios
+25;servicio;Parques y Jardines;Parques y jardines;924304357;jardinesmerida@merida.es;Calle Concordia, 9. Mérida;https://merida.es;Urbanismo;Otros edificios
+26;servicio;Proyectos Europeos;Proyectos europeos y fondos;924383656;proyectoseuropeos@merida.es;Calle Concordia, 9. Mérida;https://merida.es;Administración;Otros edificios
+27;servicio;Educación;Educación municipal;924380167;educacion@merida.es;Centro Cultural Alcazaba. Calle John Lennon, 5. Mérida;https://merida.es;Educación;Otros edificios
+28;servicio;Biblioteca Municipal;Biblioteca municipal;924330602;biblioteca@merida.es;Centro Cultural Alcazaba. Calle John Lennon, 5. Mérida;https://merida.es;Cultura y Festejos;Otros edificios
+29;servicio;Servicios Sociales y Mayores;Servicios sociales y mayores;924387407;serviciossociales@merida.es;Fondo Norte Estadio Romano. Calle Marco Agripa, s/n. Mérida;https://merida.es;Servicios Sociales y Sanidad;Otros edificios
+30;servicio;Juventud;Juventud y ocio saludable;924303267;juventud@merida.es;Centro Ocio El Economato. Calle Marquesa de Pinares, 38. Mérida;https://merida.es;Educación;Otros edificios
+31;servicio;Policía Local;Policía local y seguridad vial;924380138;policialocal@merida.es;Ronda de los Eméritos, s/n. Mérida;https://merida.es;Seguridad;Otros edificios
+32;persona;Antonio Rodríguez Osuna;Alcalde de Mérida;924380115;alcaldia@merida.es;Plaza de España, 1. Mérida;https://merida.es/tu-ayuntamiento/alcalde/saludo/;Gobierno municipal;Grupo PSOE. Teléfono del Gabinete de Alcaldía
+33;persona;Carmen Yáñez Quirós;Concejala delegada de Hacienda, Patrimonio, Gabinete Jurídico, Transparencia y Gobierno Abierto. Primera Teniente de Alcalde;;carmen.yanez@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+34;persona;Julio César Fuster Flores;Concejal delegado de Recursos Humanos, Administración General y Transformación Digital. Segundo Teniente de Alcalde y Portavoz Municipal;;juliocesar.fuster@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+35;persona;Silvia Fernández Gómez;Concejala delegada de Urbanismo y Medio Ambiente, Contrataciones y Proyectos Europeos. Tercera Teniente de Alcalde;;silvia.fernandez@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+36;persona;Marco Antonio Guijarro Ceballos;Concejal delegado de Parques y Jardines, Agricultura, Sanidad y Cementerio, Centro Zoosanitario y Mercadillo. Cuarto Teniente de Alcalde;;marcoantonio.guijarro@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE. Secretario de la Junta de Gobierno Local
+37;persona;Susana Fajardo Bautista;Concejala delegada de Educación, Accesibilidad Universal e Inclusión, Participación Ciudadana y Parque de Obras. Quinta Teniente de Alcalde;;susana.fajardo@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+38;persona;Antonio Luis Vélez Saavedra;Concejal delegado de Cultura y Bibliotecas Municipales. Sexto Teniente de Alcalde;;antonio.velez@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+39;persona;Ana Aragoneses Lillo;Concejala delegada de Igualdad, Festejos, Limpieza y Semana Santa y Año Jubilar. Octava Teniente de Alcalde;;ana.aragoneses@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+40;persona;Felipe González Martín;Concejal delegado de Turismo, Policía Local y Movilidad Urbana Sostenible. Séptimo Teniente de Alcalde;;felipe.gonzalez@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+41;persona;María Catalina Alarcón Frutos;Concejala delegada de Servicios Sociales, Mayores y Vivienda;;catalina.alarcon@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+42;persona;Antonio Marín Pérez;Concejal delegado de Deportes e Infraestructuras Deportivas;;antonio.marin@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+43;persona;Pilar Amor Molina;Concejala delegada de Formación para el Empleo, Universidad Popular, Patrimonio Arqueológico y Museos, ODS y LGTBI y Diversidad;;pilar.amor@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+44;persona;José Ángel Calle Suárez;Concejal delegado de Migraciones;;joseangel.calle@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+45;persona;Laura del Carmen Iglesias Cano;Concejala delegada de Juventud, Participación Juvenil y Ocio Saludable, Comercio y Emprendimiento y Cooperación;;laura.iglesias@merida.es;Plaza de España, 1. Mérida;https://merida.es;Gobierno municipal;Grupo PSOE
+46;persona;Santiago Amaro Barril;Concejal. Portavoz del Grupo Municipal PP;;partidopopular.merida@gmail.com;;https://www.ppmerida.es;Grupo PP;Correo del grupo municipal
+47;persona;María Eulalia Casado Vidal;Concejala del Grupo Municipal PP;;partidopopular.merida@gmail.com;;https://www.ppmerida.es;Grupo PP;Correo del grupo municipal
+48;persona;Francisco Javier Gómez Galán;Concejal del Grupo Municipal PP;;partidopopular.merida@gmail.com;;https://www.ppmerida.es;Grupo PP;Correo del grupo municipal
+49;persona;Yohana Balas Rodríguez;Concejala del Grupo Municipal PP;;partidopopular.merida@gmail.com;;https://www.ppmerida.es;Grupo PP;Correo del grupo municipal
+50;persona;Juan Carlos Perdigón González;Concejal del Grupo Municipal PP;;partidopopular.merida@gmail.com;;https://www.ppmerida.es;Grupo PP;Correo del grupo municipal
+51;persona;Sofía Gómez Aunión;Concejala del Grupo Municipal PP;;partidopopular.merida@gmail.com;;https://www.ppmerida.es;Grupo PP;Correo del grupo municipal
+52;persona;Marta Gervasia Garrido Moreno;Concejala. Portavoz del Grupo Municipal Vox;;grupomunicipal.merida@badajoz.voxespana.es;;https://merida.es;Grupo Vox;Correo del grupo municipal
+53;persona;Margarita Inmaculada López de Ayala Díez de Rivera;Concejala del Grupo Municipal Vox;;grupomunicipal.merida@badajoz.voxespana.es;;https://merida.es;Grupo Vox;Correo del grupo municipal
+54;persona;Miguel Valdés Marín;Concejal. Portavoz del Grupo Municipal X Mérida;;contacto@xmerida.es;;https://www.xmerida.es;Grupo X Mérida;Correo del grupo municipal
+55;persona;María Soledad Esteban Caballero;Concejala del Grupo Municipal X Mérida;;contacto@xmerida.es;;https://www.xmerida.es;Grupo X Mérida;Correo del grupo municipal
+56;persona;Montserrat Girón Abumalham;Concejala. Portavoz del Grupo Municipal Unidas por Mérida;;unidaspormerida@gmail.com;;https://unidaspormerida.org;Grupo Unidas por Mérida;Correo del grupo municipal
+57;grupo;Grupo Municipal PSOE;Grupo político municipal. 14 concejales;;psoedemerida@gmail.com;;https://psoemerida.es;Corporación municipal;Equipo de gobierno
+58;grupo;Grupo Municipal PP;Grupo político municipal. 6 concejales;;partidopopular.merida@gmail.com;;https://www.ppmerida.es;Corporación municipal;
+59;grupo;Grupo Municipal Vox;Grupo político municipal. 2 concejales;;grupomunicipal.merida@badajoz.voxespana.es;;https://merida.es;Corporación municipal;
+60;grupo;Grupo Municipal X Mérida;Grupo político municipal. 2 concejales;;contacto@xmerida.es;;https://www.xmerida.es;Corporación municipal;
+61;grupo;Grupo Municipal Unidas por Mérida;Grupo político municipal. 1 concejal;;unidaspormerida@gmail.com;;https://unidaspormerida.org;Corporación municipal;
+62;telefono;Junta de Extremadura;;901601601;;;https://juntaex.es;Administración;Teléfono de interés
+63;telefono;Asamblea de Extremadura;;924383000;;;https://asambleaex.es;Administración;Teléfono de interés
+64;telefono;Organismo Autónomo de Recaudación (OAR);;924210700;;;https://oar.dip-badajoz.es;Administración y Hacienda;Teléfono de interés
+65;telefono;Confederación Hidrográfica del Guadiana;;924330970;;;https://www.chguadiana.es;Administración;Teléfono de interés
+66;telefono;Centro de Empleo I Mérida (SEXPE);;924003035;;;https://sexpeemplea.juntaex.es;Empleo;Teléfono de interés
+67;telefono;ITV Mérida;;924009800;;;https://itvcitaprevia.juntaex.es;Transporte;Teléfono de interés
+68;telefono;Museo Nacional de Arte Romano;;924311690;;;https://www.culturaydeporte.gob.es/mnromano;Cultura;Teléfono de interés
+69;telefono;Palacio de Congresos;;924007330;;;https://www.palcongrex.es/merida;Cultura;Teléfono de interés
+70;telefono;Institución Ferial de Mérida (IFEME);;924372530;;;https://merida.es;Cultura y Festejos;Teléfono de interés
+71;telefono;Sala Trajano;;924009809;;;https://cemart.juntaex.es;Cultura;Teléfono de interés
+72;telefono;Centro Cultural Alcazaba;;924330680;;;https://merida.es;Cultura;Teléfono de interés
+73;telefono;Centro Universitario de Mérida (UEX);;924387068;;;https://www.unex.es;Educación;Teléfono de interés
+74;telefono;Escuela de Arte y Superior de Diseño;;924009864;;;https://escueladeartemerida.educarex.es;Educación;Teléfono de interés
+75;telefono;Escuela Superior de Hostelería de Extremadura (ESHAEX);;924488100;;;https://extremaduratrabaja.juntaex.es/eshaex;Educación;Teléfono de interés
+76;telefono;UNED Mérida;;924315050;;;https://www.unedmerida.com;Educación;Teléfono de interés
+77;telefono;Escuela Oficial de Idiomas;;924003017;;;https://eoimerida.juntaextremadura.net;Educación;Teléfono de interés
+78;telefono;Conservatorio Profesional de Música Esteban Sánchez;;924330660;;;https://conservatoriomerida.es;Educación;Teléfono de interés
+79;telefono;Centro Sociosanitario de Mérida (Hospital Psiquiátrico);;924388081;;;https://areadesaludmerida.es;Sanidad;Teléfono de interés
+80;telefono;Centro de Salud Urbano I (Pol. Nueva Ciudad);;924373421;;;https://areadesaludmerida.es;Sanidad;Teléfono de interés
+81;telefono;Centro de Salud Urbano II (San Luis);;924310200;;;https://areadesaludmerida.es;Sanidad;Teléfono de interés
+82;telefono;Centro de Salud Urbano III Obispo Paulo (Zona Sur);;924303261;;;https://areadesaludmerida.es;Sanidad;Teléfono de interés
+83;telefono;Centro de Salud Urbano Mérida Norte;;924487228;;;https://areadesaludmerida.es;Sanidad;Teléfono de interés
+84;telefono;Policía Nacional;Teléfono directo 924314711. Emergencias 091;924314711;;;;Seguridad;Teléfono de interés
+85;telefono;Guardia Civil;Teléfono directo 924371200. Emergencias 062;924371200;;;;Seguridad;Teléfono de interés
+86;telefono;Bomberos;Teléfono directo 924372861. Emergencias 080;924372861;;;;Seguridad;Teléfono de interés
+87;telefono;Protección Civil;;924310853;;;https://merida.es;Seguridad;Teléfono de interés
+88;telefono;Emergencias;;112;;;;Seguridad;Teléfono de interés
+89;telefono;Estación de Trenes de Mérida (RENFE/Adif);;902320320;;;https://www.adif.es;Transporte;Teléfono de interés
+90;telefono;Autobuses Interurbanos (Grupo Avanza);;924371404;;;https://www.avanzabus.com;Transporte;Teléfono de interés
+91;telefono;Autobuses Urbanos;;924304502;;;https://merida.vectalia.es;Transporte;Teléfono de interés
+92;telefono;Radio Taxi;;924371111;;;https://radiotaximerida.com;Transporte;Teléfono de interés
+93;telefono;Tele Taxi;;924404040;;;https://teletaximérida.com;Transporte;Teléfono de interés
+94;telefono;Aeropuerto de Badajoz-Talavera;;913211000;;;https://www.aena.es;Transporte;A unos 45 km de Mérida
+95;telefono;Servicio de Aguas (Aqualia);;900822086;;;https://www.aqualia.com/informacion-al-ciudadano/merida;Servicios municipales;Teléfono de interés
+96;telefono;Punto Limpio (GESPESA);;924373674;;;https://gespesa.es;Servicios municipales;Teléfono de interés
+97;telefono;Centro Zoosanitario (Perrera);;924330654;;;https://merida.es;Servicios municipales;Teléfono de interés
+98;telefono;Unión de Consumidores de Extremadura (UCEX);;924387178;;;https://ucex.org;Consumo;Teléfono de interés
+99;telefono;Limpieza y Recogida de Enseres (FCC);;924373163;;;https://merida.es;Servicios municipales;Teléfono de interés
+100;telefono;Alumbrado Público (Ferrovial);;924380100;;;https://merida.es;Servicios municipales;Teléfono de interés. Número general del Ayuntamiento

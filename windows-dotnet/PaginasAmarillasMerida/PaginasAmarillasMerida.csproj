@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <!-- Permite ejecutarse con .NET 8 o superior (p. ej. solo .NET 10 instalado) -->
+    <RollForward>Major</RollForward>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>PaginasAmarillasMerida</RootNamespace>
+    <AssemblyName>PaginasAmarillasMerida</AssemblyName>
+    <!-- Nombre visible del programa en Windows -->
+    <Product>Páginas Amarillas del Ayuntamiento de Mérida</Product>
+    <Description>Buscador de datos de contacto y personas de referencia del Ayuntamiento de Mérida</Description>
+  </PropertyGroup>
+
+  <!-- Los datos viajan incrustados en el ejecutable (recurso) y, si se quiere,
+       el programa también busca datos/contactos.csv junto a la carpeta del proyecto. -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\datos\contactos.csv" Link="contactos.csv" LogicalName="contactos.csv" />
+  </ItemGroup>
+
+</Project>

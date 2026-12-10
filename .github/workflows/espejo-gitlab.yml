@@ -1,0 +1,33 @@
+# Espejo automático GitHub -> GitLab (una dirección del espejo bidireccional).
+# La dirección GitLab -> GitHub está en el job "mirror-github" de .gitlab-ci.yml.
+# Empujar a GitLab un commit que ya está allí produce "Everything up-to-date"
+# (sin nuevo evento), por lo que ambos espejos no entran en bucle.
+name: Espejo a GitLab
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+
+concurrency:
+  group: espejo-gitlab
+  cancel-in-progress: false
+
+jobs:
+  espejo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Empujar a GitLab (espejo)
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+        run: |
+          if [ -z "$GITLAB_TOKEN" ]; then
+            echo "::error::Falta el secret GITLAB_TOKEN en GitHub (token de GitLab con scope api/write_repository)."
+            exit 1
+          fi
+          git remote add gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/BENDER_5000/paginas-amarillas-ayuntamiento-merida.git"
+          git push gitlab HEAD:main
+          git push gitlab --tags
