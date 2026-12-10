@@ -4,6 +4,10 @@
 #    workflow .github/workflows/espejo-gitlab.yml). Entre ambos forman el
 #    espejo bidireccional. Empujar un commit ya presente es "up-to-date"
 #    (sin evento nuevo), así que no hay bucle infinito.
+stages:
+  - test
+  - espejo
+
 probar:
   stage: test
   image: eclipse-temurin:21-jdk
